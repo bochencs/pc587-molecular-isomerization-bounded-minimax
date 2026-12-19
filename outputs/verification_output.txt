@@ -1,0 +1,10 @@
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Reaction.strict_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reaction.same_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reaction.angular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reaction.rotation_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS   84 Coulomb derivative tensors and angular identities
+PASS   Projected operator expansion and 237 weighted block cases
+PASS   Barrier, heat multiplier, dispersion and frame iteration exponents
+PASS   846 sign patterns and 198303 allocation comparisons
+Finite exact checks only. The analytic proof is in PROOF.md.
